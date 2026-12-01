@@ -24,7 +24,7 @@ The text divides into sections. We have
 - Chapter 2: 47-53 And outline of Karma Yoga
 - Chapter 2: 54-72 On Buddhi-yoga
 
-I'm going to give you 30 minutes to go through the text and explore what kinds of arguments are being drawn on. Are the two discussants talking about:
+I'm going to give you 40 minutes to go through the text **line by lone** and explore what kinds of arguments are being drawn on. Are the two discussants talking about:
 
 - Duties (deontology)
 - Consequences and happiness (consequentialism / utilitarianism) 
@@ -34,4 +34,4 @@ I'm going to give you 30 minutes to go through the text and explore what kinds o
 
 Are there any distinctive ethical approaches that are not captured on this list? If so, what are they?
 
-When we have gone through (I'd recommend making notes on the downloaded PDF), then we can discuss the shape of the argument as it unfolds.
+When we have gone through (I'd recommend making notes as you go, then we can discuss the shape of the argument as it unfolds. Remember that our big question here — and Arjuna's too — is whether violence is ever justified, if if so, when and how it can be justified.
